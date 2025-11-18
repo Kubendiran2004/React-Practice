@@ -1,0 +1,24 @@
+body{
+    margin-top: 25px;
+    padding: 10px;
+    box-sizing:border-box ;
+    border: 2px;
+    text-align: center;
+    background-color: rgb(154, 108, 180);
+}
+
+.banner{
+    background-color: rgb(31, 5, 9);
+    color: white;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+
+.logo{
+    background-color: rgb(196, 195, 207);
+}
+
+.image{
+    width: 300px;
+}
